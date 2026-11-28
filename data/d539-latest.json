@@ -1,7 +1,7 @@
 {
   "source": "https://api.taiwanlottery.com/TLCAPIWeB/Lottery/Daily539Result",
-  "updatedAt": "2026-11-28T04:54:38.346Z",
-  "latestDrawDate": "2026-11-27",
+  "updatedAt": "2026-11-28T21:14:52.096Z",
+  "latestDrawDate": "2026-11-28",
   "rows": [
     [
       2026,
@@ -2169,6 +2169,17 @@
       35,
       39,
       "115287"
+    ],
+    [
+      2026,
+      11,
+      28,
+      4,
+      12,
+      17,
+      28,
+      34,
+      "115288"
     ]
   ]
 }
